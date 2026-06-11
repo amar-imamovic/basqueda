@@ -1,0 +1,10 @@
+# FFUF Report
+
+  Command line : `ffuf -u http://searcher.htb/FUZZ -w /usr/share/seclists/Discovery/Web-Content/raft-large-directories-lowercase.txt -H Host: searcher.htb -ac -v -o ffuf-dir-enum.txt -of md`
+  Time: 2026-06-11T19:15:39Z
+
+  | FUZZ | URL | Redirectlocation | Position | Status Code | Content Length | Content Words | Content Lines | Content Type | Duration | ResultFile | ScraperData | Ffufhash
+  | :- | :-- | :--------------- | :---- | :------- | :---------- | :------------- | :------------ | :--------- | :----------- | :------------ | :-------- |
+  | search | http://searcher.htb/search |  | 12 | 405 | 153 | 16 | 6 | text/html; charset=utf-8 | 65.449232ms |  |  | ef0a9c
+  | server-status | http://searcher.htb/server-status |  | 3781 | 403 | 277 | 20 | 10 | text/html; charset=iso-8859-1 | 51.092908ms |  |  | ef0a9ec5
+  

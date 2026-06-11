@@ -1,0 +1,23 @@
+# Nmap 7.99 scan initiated Thu Jun 11 19:08:24 2026 as: /usr/lib/nmap/nmap -sT -sV -sC -O -p- -oN nmap-tcp-scan.txt searcher.htb
+Nmap scan report for searcher.htb (10.129.228.217)
+Host is up (0.10s latency).
+Not shown: 65533 closed tcp ports (conn-refused)
+PORT   STATE SERVICE VERSION
+22/tcp open  ssh     OpenSSH 8.9p1 Ubuntu 3ubuntu0.1 (Ubuntu Linux; protocol 2.0)
+| ssh-hostkey: 
+|   256 4f:e3:a6:67:a2:27:f9:11:8d:c3:0e:d7:73:a0:2c:28 (ECDSA)
+|_  256 81:6e:78:76:6b:8a:ea:7d:1b:ab:d4:36:b7:f8:ec:c4 (ED25519)
+80/tcp open  http    Apache httpd 2.4.52
+| http-server-header: 
+|   Apache/2.4.52 (Ubuntu)
+|_  Werkzeug/2.1.2 Python/3.10.6
+|_http-title: Searcher
+Device type: general purpose
+Running: Linux 5.X
+OS CPE: cpe:/o:linux:linux_kernel:5
+OS details: Linux 5.0 - 5.14
+Network Distance: 2 hops
+Service Info: OS: Linux; CPE: cpe:/o:linux:linux_kernel
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Thu Jun 11 19:08:58 2026 -- 1 IP address (1 host up) scanned in 34.21 seconds
